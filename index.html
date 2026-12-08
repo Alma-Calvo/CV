@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ============ CONFIGURACIÓN DE LA PÁGINA (NO TOCAR, salvo el <title>) ============ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- MODIFICAR: título que aparece en la pestaña del navegador -->
+  <title>Tu Nombre | Portafolio</title>
+  <!-- MODIFICAR: descripción que aparece en Google -->
+  <meta name="description" content="Portafolio de Tu Nombre: técnica en informática y estudiante de ingeniería en informática.">
+
+  <!-- Tipografías formales de Google Fonts (NO TOCAR): Source Serif 4 (títulos) y Source Sans 3 (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Enlace al CSS y al JS (NO TOCAR; los tres archivos deben estar en la misma carpeta) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ MENÚ SUPERIOR (NO TOCAR; solo el nombre del logo si quieres) ============ -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <!-- MODIFICAR: texto corto que aparece a la izquierda del menú (tus iniciales o nombre) -->
+      <a href="#inicio" class="navbar__logo">Tu Nombre</a>
+
+      <!-- Botón hamburguesa para celular (NO TOCAR) -->
+      <button class="navbar__toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Enlaces del menú. Cada href apunta al id de una sección más abajo (NO cambiar los href) -->
+      <nav id="menu" class="navbar__menu">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#titulos">Títulos</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PORTADA / PRESENTACIÓN ============ -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+
+        <!-- MODIFICAR: foto. Guarda tu imagen en la misma carpeta y cambia "foto.jpg" por el nombre de tu archivo.
+             Si no tienes foto aún, se verá un círculo vacío. -->
+        <img src="foto.jpg" alt="Foto de perfil" class="hero__photo">
+
+        <div class="hero__text">
+          <!-- MODIFICAR: tu nombre completo -->
+          <h1>Tu Nombre Completo</h1>
+          <!-- MODIFICAR: tu ciudad y país (texto pequeño) -->
+          <p class="hero__location">Ciudad, País</p>
+          <!-- MODIFICAR: tu título/profesión -->
+          <p class="hero__title">Técnica en informática profesional y personal y estudiante de ingeniería en informática</p>
+          <!-- MODIFICAR: cambia el href por tu enlace de contacto (WhatsApp, LinkedIn, mailto:..., etc.).
+               Si quieres que baje al formulario de esta página, deja "#contacto". -->
+          <a href="#contacto" class="btn btn--light">Contáctame</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="section">
+      <div class="container container--narrow">
+        <h2>Sobre mí</h2>
+        <!-- MODIFICAR: tu descripción. Puedes agregar más párrafos copiando la línea <p> -->
+        <p>Escribe aquí una breve descripción sobre ti: quién eres, qué estudias, qué te apasiona de la informática y qué tipo de trabajos te gustaría realizar.</p>
+      </div>
+    </section>
+
+    <!-- ============ TÍTULOS ============ -->
+    <section id="titulos" class="section section--alt">
+      <div class="container">
+        <h2>Títulos</h2>
+        <div class="grid">
+
+          <!-- TARJETA DE TÍTULO. Para agregar otro título, copia desde <article> hasta </article> y pégalo debajo -->
+          <article class="card">
+            <!-- MODIFICAR: nombre del título -->
+            <h3 class="card__title">Técnica en Informática Profesional y Personal</h3>
+            <!-- MODIFICAR: institución y año (texto pequeño) -->
+            <p class="card__text">Nombre de la institución, año</p>
+            <!-- MODIFICAR: enlace a la foto/PDF del título (puede ser un archivo de tu carpeta como "titulo.jpg" o un link de Drive) -->
+            <a href="titulo.jpg" target="_blank" rel="noopener" class="btn">Ver título</a>
+          </article>
+          <!-- FIN DE LA TARJETA DE TÍTULO -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2>Proyectos</h2>
+        <div class="grid">
+
+          <!-- ===== PLANTILLA DE TARJETA DE PROYECTO =====
+               Para agregar un proyecto nuevo: copia TODO desde <article> hasta </article>,
+               pégalo justo debajo de la última tarjeta y cambia los textos. -->
+          <article class="card">
+            <!-- MODIFICAR: título del proyecto -->
+            <h3 class="card__title">Nombre del proyecto 1</h3>
+            <!-- MODIFICAR: descripción corta del proyecto (letra más pequeña) -->
+            <p class="card__text">Descripción breve de qué hace este proyecto y con qué tecnologías lo hiciste.</p>
+            <!-- MODIFICAR: enlace al proyecto (GitHub, sitio web, etc.) -->
+            <a href="https://github.com/tu-usuario/proyecto-1" target="_blank" rel="noopener" class="btn">Ver proyecto</a>
+          </article>
+          <!-- ===== FIN DE LA TARJETA ===== -->
+
+          <article class="card">
+            <h3 class="card__title">Nombre del proyecto 2</h3>
+            <p class="card__text">Descripción breve de qué hace este proyecto y con qué tecnologías lo hiciste.</p>
+            <a href="https://github.com/tu-usuario/proyecto-2" target="_blank" rel="noopener" class="btn">Ver proyecto</a>
+          </article>
+
+          <!-- AQUÍ PEGAS LAS NUEVAS TARJETAS -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO / FORMULARIO (NO cambiar los name="" ni los id="") ============ -->
+    <section id="contacto" class="section section--alt">
+      <div class="container container--narrow">
+        <h2>Trabajemos juntos</h2>
+        <p>Si quieres que colaboremos, déjame tus datos y te responderé por correo.</p>
+
+        <form id="contactForm" class="form" novalidate>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="name" required autocomplete="name">
+
+          <label for="email">Tu correo</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+
+          <label for="notas">Notas</label>
+          <textarea id="notas" name="message" rows="5" required></textarea>
+
+          <!-- Campo oculto anti-spam (NO TOCAR) -->
+          <input type="text" name="_honey" class="hidden-field" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="btn btn--solid">Enviar mensaje</button>
+          <!-- Aquí el JS muestra si se envió o hubo error (NO TOCAR) -->
+          <p id="formStatus" class="form__status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <!-- MODIFICAR: tu nombre -->
+        <p class="footer__name">Tu Nombre Completo</p>
+        <!-- MODIFICAR: tu correo (se puede dejar este) -->
+        <p><a href="mailto:almavcalvoa@gmail.com">almavcalvoa@gmail.com</a></p>
+        <!-- MODIFICAR: tu teléfono (o borra esta línea) -->
+        <p>+54 000 000 0000</p>
+      </div>
+      <!-- MODIFICAR: redes sociales. Cambia el href de cada una; borra las que no uses o copia una línea para agregar otra -->
+      <div class="footer__links">
+        <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/tu-usuario" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <!-- El año se actualiza solo (NO TOCAR el span) -->
+    <p class="footer__copy">© <span id="year"></span> Tu Nombre Completo. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
